@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHaven | About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+        <div class="logo">
+            <h1>TechHaven</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <!-- Notice how class="active" is now on the About Us link! -->
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <main style="padding: 60px 20px; max-width: 1000px; margin: auto; display: flex; flex-direction: column; gap: 60px;">
+
+        <section style="text-align: center; max-width: 700px; margin: auto;">
+            <h2 style="font-size: 36px; margin-bottom: 20px; color: var(--text-main);">About TechHaven</h2>
+            <p style="color: var(--text-light); font-size: 18px;">TechHaven is your go-to destination for cutting-edge computers and accessories. Since our founding, we have strived to provide exceptional products, expert technical support, and reliable service to meet all your technology needs.</p>
+        </section>
+
+        <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+            <div class="card" style="text-align: center; align-items: center;">
+                <div style="font-size: 40px; margin-bottom: 15px;">🚀</div>
+                <h4 style="margin-bottom: 10px; color: var(--text-main);">Fast Service</h4>
+                <p>We pride ourselves on quick turnaround times for all repairs, orders, and custom builds.</p>
+            </div>
+            <div class="card" style="text-align: center; align-items: center;">
+                <div style="font-size: 40px; margin-bottom: 15px;">🛡️</div>
+                <h4 style="margin-bottom: 10px; color: var(--text-main);">Quality Guaranteed</h4>
+                <p>All our hardware and repair services come backed by a comprehensive store warranty.</p>
+            </div>
+            <div class="card" style="text-align: center; align-items: center;">
+                <div style="font-size: 40px; margin-bottom: 15px;">🤝</div>
+                <h4 style="margin-bottom: 10px; color: var(--text-main);">Expert Advice</h4>
+                <p>Our passionate staff are always ready to help you find the perfect tech solution.</p>
+            </div>
+        </section>
+
+        <section style="display: flex; gap: 30px; flex-wrap: wrap;">
+            
+            <div style="flex: 1; min-width: 300px; background: var(--surface-color); padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+                <h3 style="margin-bottom: 25px; color: var(--text-main);">Store Hours</h3>
+                <table style="width: 100%; text-align: left; border-collapse: collapse;">
+                    <tr style="border-bottom: 1px solid #f1f5f9;">
+                        <td style="padding: 15px 0; font-weight: 600;">Monday - Friday</td>
+                        <td style="padding: 15px 0; color: var(--text-light); text-align: right;">9:00 AM - 6:00 PM</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f1f5f9;">
+                        <td style="padding: 15px 0; font-weight: 600;">Saturday</td>
+                        <td style="padding: 15px 0; color: var(--text-light); text-align: right;">10:00 AM - 4:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px 0; font-weight: 600;">Sunday</td>
+                        <td style="padding: 15px 0; color: var(--text-light); text-align: right;">Closed</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div style="flex: 1; min-width: 300px; background: var(--surface-color); padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+                <h3 style="margin-bottom: 25px; color: var(--text-main);">Meet the Team</h3>
+                <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 20px;">
+                    
+                    <li style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 45px; height: 45px; background: var(--accent-color); color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold;">AM</div>
+                        <div>
+                            <p style="font-weight: 600; margin: 0;">Abul Hasnat Masud</p>
+                            <p style="font-size: 14px; color: var(--text-light); margin: 0;">Store Manager</p>
+                        </div>
+                    </li>
+                    
+                    <li style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 45px; height: 45px; background: var(--accent-color); color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold;">TS</div>
+                        <div>
+                            <p style="font-weight: 600; margin: 0;">Talha Saif</p>
+                            <p style="font-size: 14px; color: var(--text-light); margin: 0;">Lead Technician</p>
+                        </div>
+                    </li>
+                    
+                    <li style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 45px; height: 45px; background: var(--accent-color); color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold;">SP</div>
+                        <div>
+                            <p style="font-weight: 600; margin: 0;">Sachin Paudel</p>
+                            <p style="font-size: 14px; color: var(--text-light); margin: 0;">Customer Support</p>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <!-- Paste standard footer here -->
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHaven | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+        <div class="logo">
+            <h1>TechHaven</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <!-- Notice how class="active" is now on the Contact link! -->
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding: 60px 20px; max-width: 1000px; margin: auto; display: flex; flex-direction: column; gap: 60px;">
+
+        <section style="text-align: center; max-width: 600px; margin: auto;">
+            <h2 style="font-size: 36px; margin-bottom: 15px; color: var(--text-main);">Get in Touch</h2>
+            <p style="color: var(--text-light); font-size: 18px;">Have a question about a product, need a custom PC quote, or want to book a repair? Our team is ready to help.</p>
+        </section>
+
+        <section style="display: flex; gap: 40px; flex-wrap: wrap;">
+            
+            <div style="flex: 1; min-width: 300px; display: flex; flex-direction: column; gap: 20px;">
+                
+                <div style="background: var(--surface-color); padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 20px;">
+                    <div style="font-size: 32px;">📍</div>
+                    <div>
+                        <h4 style="color: var(--text-main); margin-bottom: 5px;">Visit Us</h4>
+                        <p style="color: var(--text-light); margin: 0; font-size: 15px;">12344 Silicon Ave<br>Sydney, NSW 2000</p>
+                    </div>
+                </div>
+
+                <div style="background: var(--surface-color); padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 20px;">
+                    <div style="font-size: 32px;">✉️</div>
+                    <div>
+                        <h4 style="color: var(--text-main); margin-bottom: 5px;">Email Us</h4>
+                        <p style="color: var(--text-light); margin: 0; font-size: 15px;">support@techhaven.com<br>sales@techhaven.com</p>
+                    </div>
+                </div>
+
+                <div style="background: var(--surface-color); padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 20px;">
+                    <div style="font-size: 32px;">📞</div>
+                    <div>
+                        <h4 style="color: var(--text-main); margin-bottom: 5px;">Call Us</h4>
+                        <p style="color: var(--text-light); margin: 0; font-size: 15px;">(02) 1234 5678<br>Mon-Sat, 9am - 6pm</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="flex: 1.5; min-width: 300px; background: var(--surface-color); padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+                <h3 style="margin-bottom: 25px; color: var(--text-main);">Send us a Message</h3>
+                
+                <form action="#" method="post" style="display: flex; flex-direction: column; gap: 20px;">
+                    
+                    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <label for="name" style="font-size: 14px; font-weight: 600; color: var(--text-main); display: block; margin-bottom: 8px;">Name</label>
+                            <input type="text" id="name" name="name" required style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit;">
+                        </div>
+                        <div style="flex: 1; min-width: 200px;">
+                            <label for="email" style="font-size: 14px; font-weight: 600; color: var(--text-main); display: block; margin-bottom: 8px;">Email Address</label>
+                            <input type="email" id="email" name="email" required style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit;">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="subject" style="font-size: 14px; font-weight: 600; color: var(--text-main); display: block; margin-bottom: 8px;">Inquiry Type</label>
+                        <select id="subject" name="subject" style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; background-color: white;">
+                            <option value="general">General Question</option>
+                            <option value="support">Technical Support</option>
+                            <option value="sales">Sales & Custom Builds</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="message" style="font-size: 14px; font-weight: 600; color: var(--text-main); display: block; margin-bottom: 8px;">Message</label>
+                        <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; resize: vertical;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="align-self: flex-start; margin-top: 10px;">Send Message</button>
+                </form>
+            </div>
+            
+        </section>
+
+        <section style="border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); height: 400px; background-color: #e2e8f0;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105994.75706530665!2d151.1274384501258!3d-33.87498425211915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129838f39a743f%3A0x3017d681632a850!2sSydney%20NSW!5e0!3m2!1sen!2sau!4v1715456485000!5m2!1sen!2sau" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <!-- Paste standard footer here -->
+    </footer>
+
+</body>
+</html>
